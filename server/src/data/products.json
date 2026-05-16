@@ -1,0 +1,37 @@
+[
+  {
+    "id": "p1",
+    "name": "Minimalist Watch",
+    "price": 1999,
+    "description": "Sleek everyday watch with Japanese movement and leather strap.",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=800&auto=format&fit=crop&crop=faces"
+  },
+  {
+    "id": "p2",
+    "name": "Noise-cancelling Headphones",
+    "price": 3499,
+    "description": "Comfortable over-ear headphones with deep bass and ANC.",
+    "image": "https://images.unsplash.com/photo-1518444025624-1d2e0f29b7b4?q=80&w=800&auto=format&fit=crop&crop=faces"
+  },
+  {
+    "id": "p3",
+    "name": "Vintage Backpack",
+    "price": 2499,
+    "description": "Rugged canvas backpack with laptop compartment and water-resistant coating.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop&crop=faces"
+  },
+  {
+    "id": "p4",
+    "name": "Smartphone X",
+    "price": 19999,
+    "description": "Flagship smartphone with stunning display and pro camera system.",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=800&auto=format&fit=crop&crop=faces"
+  },
+  {
+    "id": "p5",
+    "name": "Portable Bluetooth Speaker",
+    "price": 2999,
+    "description": "Compact speaker with rich sound and long battery life.",
+    "image": "https://images.unsplash.com/photo-1518444025624-1d2e0f29b7b4?q=80&w=800&auto=format&fit=crop&crop=faces"
+  }
+]
